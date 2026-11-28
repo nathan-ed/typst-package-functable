@@ -1,5 +1,5 @@
 /// Comprehensive tests for sign-table
-#import "@local/functable:0.1.0": sign-table, fun-table
+#import "../src/lib.typ": sign-table, fun-table
 
 #set page(width: 22cm, height: auto, margin: 1cm)
 #set text(size: 10pt)

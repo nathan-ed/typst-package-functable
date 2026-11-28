@@ -37,7 +37,7 @@
   #v(0.3em)
   #text(size: 13pt, fill: rgb("#555"))[Sign, variation and value tables for French mathematics]
   #v(0.3em)
-  #text(size: 10pt, fill: rgb("#888"))[Version 0.1.0 — Nathan Scheinmann — 2026-07-14]
+  #text(size: 10pt, fill: rgb("#888"))[Version 0.2.1 — Nathan Scheinmann — 2026-10-06]
 ]
 
 #v(1.5em)
